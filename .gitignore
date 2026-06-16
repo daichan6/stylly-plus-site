@@ -1,0 +1,5 @@
+.DS_Store
+.vscode/
+*.log
+img/_bak2/
+img/*_orig_bak.png
