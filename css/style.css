@@ -337,7 +337,7 @@ img { max-width: 100%; height: auto; vertical-align: bottom; }
 .footerLogo img.logoImg { width: 100%; max-width: 170px; }
 
 /* フッターSNS（FB+IG結合画像） */
-.sideSns li img { max-width: 120px; }
+.sideSns li img { max-width: 60px; }
 
 /* 下層は1カラムにもできるよう main 幅を確保（サイドバー有り） */
 .lower #contents { align-items: flex-start; }
