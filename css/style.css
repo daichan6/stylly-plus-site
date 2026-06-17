@@ -424,6 +424,14 @@ img { max-width: 100%; height: auto; vertical-align: bottom; }
 .pager a, .pager span { font-size: 13px; color: #c08a8a; }
 .pager .disabled { color: #ccc; }
 
+/* ============ サイトマップ ============ */
+.sitemapList { margin: 4px 0 28px; }
+.sitemapList li { border-bottom: 1px dotted #e3d3c8; }
+.sitemapList li a { display: block; padding: 14px 8px 14px 26px; position: relative;
+  color: #6b574c; transition: background .3s, padding-left .3s; }
+.sitemapList li a::before { content: "》"; position: absolute; left: 6px; color: #c08a8a; }
+.sitemapList li a:hover { background: #f7efe9; text-decoration: none; padding-left: 32px; }
+
 /* ============ レスポンシブ ============ */
 @media screen and (max-width: 768px) {
   #gNaviPc { display: none; }
